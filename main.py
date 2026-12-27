@@ -1,3 +1,5 @@
+"""Print and save a New Year's Day out-of-office reply that renews itself."""
+
 import sys
 from pathlib import Path
 
